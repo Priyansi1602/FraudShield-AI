@@ -7,6 +7,9 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.3-38B2AC?logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.9-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-FraudShield_AI-brightgreen?logo=render&logoColor=white)](https://fraudshield-frontend-ugvi.onrender.com)
+
+> 🌐 **Live Website:** [https://fraudshield-frontend-ugvi.onrender.com](https://fraudshield-frontend-ugvi.onrender.com)
 
 **FraudShield AI** is an AI-powered financial transaction surveillance and fraud prevention platform. It ingests digital banking streams, extracts balance-delta anomalies, computes risk probabilities in real time using an ensemble Machine Learning model (`RandomForestClassifier`), flags fraudulent activities with sub-150ms latency, and maintains an immutable cryptographic audit ledger for forensic compliance.
 
